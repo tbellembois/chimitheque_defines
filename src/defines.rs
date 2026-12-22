@@ -607,7 +607,7 @@ pub static CLASSES_OF_COMPOUNDS: [&str; 206] = [
 /// One unit equals `conversion_factor` base units, e.g. 1 mL = 0.001 L. Stock
 /// totals are computed with these factors. Temperatures can not be converted
 /// with a factor: their factors are not used in computations.
-pub static UNITS: [(&i8, &str, &f64, &str, Option<i8>); 23] = [
+pub static UNITS: [(&i8, &str, &f64, &str, Option<i8>); 24] = [
     (&1, "L", &1.0, "quantity", None),
     (&2, "mL", &0.001, "quantity", Some(1)),
     (&3, "µL", &1.0e-06, "quantity", Some(1)),
@@ -631,6 +631,7 @@ pub static UNITS: [(&i8, &str, &f64, &str, Option<i8>); 23] = [
     (&22, "%", &1.0, "concentration", None),
     (&23, "X", &1.0, "concentration", None),
     (&24, "g/mol", &1.0, "molecular_weight", None),
+    (&25, "item", &1.0, "quantity", None),
 ];
 
 // =============================================
